@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="循着初唐年表，了解李世民、贞观之治与昭陵六骏。">
+  <title>李世民 · 贞观纪事</title>
+  <style>
+    :root {
+      --paper: #f8f0e1;
+      --ink: #29231e;
+      --brick: #8e3b2c;
+      --gold: #dec19b;
+      --line: #d9c7aa;
+      --serif: "Songti SC", "Noto Serif CJK SC", SimSun, serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.85 system-ui, sans-serif; }
+    a { color: inherit; text-underline-offset: .22em; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    h1, h2, h3 { font-family: var(--serif); line-height: 1.2; margin: 0; }
+    p { margin: .75rem 0 0; }
+    .wrap { width: min(1080px, calc(100% - 48px)); margin-inline: auto; }
+    header, footer { background: #211b17; color: var(--paper); }
+    nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .6rem 1.5rem; padding: 1rem 0; border-bottom: 1px solid #ffffff33; }
+    nav strong { font-family: var(--serif); letter-spacing: .14em; }
+    nav div { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+    nav a { color: var(--gold); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .hero { display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; gap: clamp(2rem, 7vw, 6rem); padding-block: clamp(2.5rem, 7vw, 5rem); }
+    .eyebrow { color: var(--gold); font-size: .85rem; letter-spacing: .12em; }
+    h1 { font-size: clamp(4rem, 10vw, 8rem); margin: .55rem 0; }
+    .subtitle { font: 700 clamp(1.25rem, 3vw, 1.8rem)/1.5 var(--serif); color: var(--gold); }
+    .intro { max-width: 31rem; color: #eadcc7; }
+    .cta { display: inline-block; background: var(--brick); padding: .65rem 1.1rem; margin-top: 1.4rem; text-decoration: none; }
+    .cta:hover { background: #a24837; }
+    figure { max-width: 400px; margin: 0; }
+    figure img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 4.5; object-fit: cover; object-position: center 22%; padding: .4rem; border: 1px solid #dec19b77; }
+    figcaption { text-align: right; font-size: .8rem; color: var(--gold); margin-top: .4rem; }
+    section { padding-block: clamp(2.8rem, 6vw, 5rem); }
+    h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
+    h3 { font-size: 1.35rem; }
+    .timeline { display: grid; grid-template-columns: 1fr 1.8fr; gap: 1.7rem 3rem; }
+    .events { border-top: 1px solid var(--line); }
+    details { border-bottom: 1px solid var(--line); }
+    summary { cursor: pointer; padding: .85rem .15rem; font-weight: 700; }
+    summary::marker, time { color: var(--brick); }
+    time { display: inline-block; min-width: 3.6rem; font-variant-numeric: tabular-nums; }
+    details p { margin: 0 0 .95rem 1.25rem; }
+    .governance { background: #eee1c9; border-block: 1px solid var(--line); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.5rem; }
+    .cards article { background: var(--paper); border: 1px solid var(--line); border-top: 3px solid var(--brick); padding: 1.2rem; }
+    .legacy p { max-width: 45rem; }
+    .legacy a { color: var(--brick); }
+    footer { padding-block: 1.6rem; }
+    footer ul { display: flex; flex-wrap: wrap; gap: .5rem 1.3rem; list-style: none; padding: 0; margin: .6rem 0 0; color: var(--gold); font-size: .9rem; }
+    @media (max-width: 680px) {
+      .wrap { width: calc(100% - 36px); }
+      .hero, .timeline, .cards { grid-template-columns: 1fr; }
+      figure { max-width: 320px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="站内导航">
+        <strong>贞观纪事</strong>
+        <div>
+          <a href="#timeline">生平年表</a>
+          <a href="#reign">贞观之治</a>
+          <a href="#legacy">昭陵六骏</a>
+          <a href="#sources">参考资料</a>
+        </div>
+      </nav>
+      <div class="hero">
+        <div>
+          <p class="eyebrow">唐朝第二位皇帝 · 626—649 年在位</p>
+          <h1>李世民</h1>
+          <p class="subtitle">从秦王到唐太宗</p>
+          <p class="intro">他参与建立唐朝，经玄武门之变登上帝位。在长安，他与群臣整饬吏治、恢复民生，开启了后世所称的贞观之治。</p>
+          <a class="cta" href="#timeline">浏览生平年表 ↓</a>
+        </div>
+        <figure>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Tang_Emperor_Taizong.jpg"
+               width="472" height="661" referrerpolicy="no-referrer"
+               alt="古画中的唐太宗李世民肖像">
+          <figcaption><a href="https://commons.wikimedia.org/wiki/File:Tang_Emperor_Taizong.jpg">唐太宗像 · 维基共享资源</a></figcaption>
+        </figure>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="timeline wrap" id="timeline" aria-labelledby="timeline-title">
+      <div>
+        <h2 id="timeline-title">生平年表</h2>
+        <p>选择年份，展开事件详情。</p>
+      </div>
+      <div class="events">
+        <details open>
+          <summary><time datetime="618">618</time> 唐朝建立，受封秦王</summary>
+          <p>李渊称帝，建立唐朝。李世民受封秦王，随后率军征战，参与统一隋末分裂的各地。</p>
+        </details>
+        <details>
+          <summary><time datetime="626">626</time> 玄武门之变与即位</summary>
+          <p>在与太子李建成的继承权争斗中，李世民发动玄武门之变，李建成与齐王李元吉被杀。同年，李渊退位，李世民即位。</p>
+        </details>
+        <details>
+          <summary><time datetime="627">627</time> 改元贞观</summary>
+          <p>即位次年改元贞观。朝廷重视农桑、减轻部分赋役，并任用房玄龄、杜如晦等大臣整饬政务。</p>
+        </details>
+        <details>
+          <summary><time datetime="630">630</time> 东突厥汗国覆亡</summary>
+          <p>李靖等人率唐军击败东突厥，颉利可汗被俘。唐廷随后着手安置降众。</p>
+        </details>
+        <details>
+          <summary><time datetime="641">641</time> 文成公主入吐蕃</summary>
+          <p>文成公主入吐蕃，与赞普松赞干布成婚。和亲成为唐廷处理唐蕃关系的一项重要举措。</p>
+        </details>
+        <details>
+          <summary><time datetime="649">649</time> 唐太宗去世</summary>
+          <p>李世民在翠微宫含风殿去世，葬于昭陵。太子李治继位，即唐高宗。</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="governance" id="reign" aria-labelledby="reign-title">
+      <div class="wrap">
+        <h2 id="reign-title">贞观之治</h2>
+        <p>隋末战乱之后，唐初朝廷着手恢复生产、重建地方秩序，并处理边疆关系。</p>
+        <div class="cards">
+          <article>
+            <h3>用人与纳谏</h3>
+            <p>房玄龄、杜如晦参与处理朝政。魏徵多次直言进谏，君臣间的问答后来成为《贞观政要》的重要内容。</p>
+          </article>
+          <article>
+            <h3>赋役与农桑</h3>
+            <p>朝廷推行均田制和租庸调法，并通过劝课农桑、减轻部分赋役等措施恢复战乱后的生产。</p>
+          </article>
+          <article>
+            <h3>边疆与外交</h3>
+            <p>从对东突厥用兵到与吐蕃和亲，唐廷通过战争、安置降众和联姻处理不同的边疆关系。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="legacy wrap" id="legacy" aria-labelledby="legacy-title">
+      <h2 id="legacy-title">昭陵六骏</h2>
+      <p>李世民下令把征战时骑乘过的六匹马刻成石雕，立于昭陵。故宫博物院藏有金代画家赵霖所绘的《昭陵六骏图》，其中飒露紫身旁的人正在为它拔箭。</p>
+      <p><a href="https://www.dpm.org.cn/collection/paint/228287.html">在故宫博物院查看画卷</a></p>
+    </section>
+  </main>
+
+  <footer id="sources">
+    <div class="wrap">
+      <h3>参考资料</h3>
+      <ul>
+        <li><a href="https://www.dpm.org.cn/lemmas/244234.html">故宫博物院 · 李世民</a></li>
+        <li><a href="https://www.gsjn.gov.cn/zjjn/cjmr/art/2022/art_414aaa13d1e546f0a1f28312d0f7d978.html">静宁县人民政府 · 李世民</a></li>
+        <li><a href="https://www.dpm.org.cn/collection/paint/228287.html">故宫博物院 · 赵霖昭陵六骏图卷</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
